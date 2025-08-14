@@ -1,0 +1,45 @@
+{
+  "companies": [
+    "Audi",
+    "Bmw",
+    "Chevrolet",
+    "Datsun",
+    "Fiat",
+    "Force",
+    "Ford",
+    "Hindustan",
+    "Honda",
+    "Hyundai",
+    "Jaguar",
+    "Jeep",
+    "Land",
+    "Mahindra",
+    "Maruti",
+    "Mercedes",
+    "Mini",
+    "Mitsubishi",
+    "Nissan",
+    "Renault",
+    "Skoda",
+    "Tata",
+    "Toyota",
+    "Volkswagen",
+    "Volvo"
+  ],
+  "fuel_types": [
+    "Diesel",
+    "Lpg",
+    "Petrol"
+  ],
+  "year_min": 1995,
+  "year_max": 2019,
+  "kms_max": 400000,
+  "feature_columns": [
+    "name",
+    "company",
+    "year",
+    "kms_driven",
+    "fuel_type"
+  ],
+  "target_column": "Price"
+}
